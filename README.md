@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة screen_manager للغة APL
 
 مكتبة screen_session_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `screen_session_manager`.
